@@ -1,0 +1,5 @@
+{
+  "project": "vMAR.LSS.Expansion",
+  "module": "expansion",
+  "target": "lss_exp_cli"
+}
