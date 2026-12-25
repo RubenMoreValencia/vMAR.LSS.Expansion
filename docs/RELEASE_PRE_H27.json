@@ -1,0 +1,10 @@
+{
+  "project": "vMAR.LSS.Expansion",
+  "milestone": "LSS-H25",
+  "version": "0.3.2-h25-local",
+  "state": "accepted-local-scoped",
+  "approved_milestones": "H13-H20",
+  "formal_acceptance": "approved-owner-scoped",
+  "publication": "owner-managed",
+  "previous_release": "docs/RELEASE_PRE_H25.json"
+}

@@ -1,0 +1,3 @@
+"origen","relacion","destino","puntaje_pertinencia","estado_C","estado_R","pass"
+"evidencia confirma","mejora","proceso",1,"validada_localmente","validada_localmente",TRUE
+"evidencia","confirma","mejora proceso",1,"rechazada","rechazada",TRUE

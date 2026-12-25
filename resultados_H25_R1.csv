@@ -1,0 +1,8 @@
+"s","entrada","salida","decaimiento","referencia","c","diferencia","pass"
+0,0,0,0,0,0,0,TRUE
+1,0.2,0.1,0.1,1,1,0,TRUE
+2,1,0,0.5,2,2,0,TRUE
+10,0,2,0.1,7,7,0,TRUE
+1,0,2,0,,,,TRUE
+0,0,0,1,0,0,0,TRUE
+1,0,0,1.1,,,,TRUE
