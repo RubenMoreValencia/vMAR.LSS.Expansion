@@ -270,7 +270,8 @@ lss_exp_status lss_exp_analyze(const lss_exp_engine *e,const char *source,const 
  if(!full||!qn||!split(qn,&q))goto fail;
  if(strlen(full)>SIZE_MAX-strlen(qn)-2)goto fail;
  combined=malloc(strlen(full)+strlen(qn)+2);if(!combined)goto fail;
- sprintf(combined,"%s %s",full,qn);
+ int combined_written=snprintf(combined,strlen(full)+strlen(qn)+2,"%s %s",full,qn);
+ if(combined_written<0||(size_t)combined_written>=strlen(full)+strlen(qn)+2)goto fail;
  alln=norm(combined,strlen(combined));if(!alln||!split(alln,&all))goto fail;
  size_t start=0,sentence=0;
  for(size_t i=0;i<=ns;i++){
